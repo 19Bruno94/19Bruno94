@@ -1,15 +1,16 @@
-<h1 align="center">Olá, eu sou o Bruno 👋</h1>
+<h1 align="center">Bruno</h1>
 
 <p align="center">
-  Técnico de campo em telecom (fibra óptica e redes) que cria aplicativos para resolver problemas reais do dia a dia.<br>
+  <b>Data Technician · Telecom Infrastructure · Mobile &amp; Web Development</b><br>
   São Paulo, Brasil
 </p>
 
 <p align="center">
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
@@ -17,39 +18,61 @@
 
 ---
 
-## Sobre mim
+### Perfil
 
-Trabalho com infraestrutura de telecomunicações: instalação de fibra óptica, configuração de switches, roteadores e gateways de voz, e atendimento técnico em campo.
-No tempo livre transformo planilhas e tarefas repetitivas em aplicativos de celular simples, seguros e que se atualizam sozinhos.
+Técnico de dados em infraestrutura de telecomunicações, com atuação em campo: redes ópticas (FTTx), configuração de switches de acesso e agregação, roteadores e gateways de voz SIP.
+Desenvolvo aplicações mobile e web que digitalizam processos operacionais e financeiros, com foco em segurança, baixo custo de operação e atualização contínua sem intervenção do usuário.
 
-## Projetos
+### Competências técnicas
 
-### 📊 Pontos vs Produção
-App para técnicos de campo acompanharem a própria produção do mês e a pontuação de cada serviço executado.
-**No que ajuda:** substitui a planilha manual, mostra na hora quanto cada serviço vale e em que faixa de pagamento o técnico está, gera relatórios em PDF e CSV e mantém os dados sincronizados na nuvem. Já é usado por outros técnicos da equipe.
-`Android` `PWA` `Supabase`
-
-### 💰 Orçamento
-App de orçamento doméstico: contas fixas, cartões, parcelados e rendas mês a mês, com saldo acumulado e projeção dos meses seguintes.
-**No que ajuda:** permite simular uma compra antes de fazê-la, marcar contas pagas com um toque e decidir dentro do app quem da família pode editar e quem só consulta. Atualiza sozinho em todos os aparelhos.
-`Android` `PWA` `Supabase`
-
-### 👗 Revenda Consignada
-Sistema de celular para quem revende roupas em consignação: estoque, vendas, recebimentos e recibos enviados pelo WhatsApp.
-**No que ajuda:** feito para uma pessoa idosa usar sem dificuldade. Lê código de barras e etiquetas pela câmera, calcula automaticamente a comissão e o repasse de cada venda e mostra o que ainda falta receber. *(projeto privado)*
-`Web` `Vercel` `Supabase`
-
-### 🛡️ Backup automático
-Rotina que faz, todos os dias, uma cópia completa dos bancos de dados dos meus apps e guarda no Google Drive, com teste mensal de restauração.
-**No que ajuda:** garante que nenhum dado dos usuários se perde, sem custo e sem precisar lembrar de fazer nada. *(projeto privado)*
-`GitHub Actions` `PostgreSQL`
-
-## Como eu trabalho
-
-- **Segurança em primeiro lugar:** regras de acesso aplicadas no banco de dados, não só na tela.
-- **Feito para quem usa:** telas simples, letras grandes quando precisa, e nada de instalar atualização na mão.
-- **Custo zero ou quase zero:** uso planos gratuitos sempre que atendem bem.
+| Área | Tecnologias e práticas |
+|---|---|
+| **Redes e telecom** | Fibra óptica, switching (Datacom, Fiberhome, Raisecom), roteamento (MikroTik), gateways VoIP/SIP |
+| **Front-end** | HTML, CSS, JavaScript (vanilla), PWA, Service Workers |
+| **Mobile** | Android nativo (WebView híbrido), autenticação biométrica, distribuição de APK |
+| **Back-end e dados** | PostgreSQL, Supabase (Auth, RLS, RPC, Edge Functions), Serverless Functions na Vercel |
+| **Segurança** | Row Level Security, sessão em cookie HttpOnly, criptografia AES-256-GCM, rate limiting, CAPTCHA (Cloudflare Turnstile), validação de entrada |
+| **DevOps** | GitHub Actions, GitHub Pages, deploy contínuo, backup automatizado com teste de restauração |
 
 ---
 
-<p align="center"><sub>Aberto a trocar ideias sobre automação, telecom e apps para o dia a dia.</sub></p>
+### Projetos
+
+#### Pontos vs Produção
+Aplicação para técnicos de campo acompanharem produção mensal e pontuação por tipo de serviço, com cálculo automático de faixas de pagamento.
+- Arquitetura híbrida: PWA + app Android nativo com WebView e ponte para exportação de PDF/CSV
+- Sincronização em nuvem com Supabase e isolamento de dados por usuário via RLS
+- Painel administrativo, autenticação biométrica e proteção anti-bot no login
+- Atualização automática via GitHub Pages com controle de versão
+
+`Android` `PWA` `Supabase` `PostgreSQL`
+
+#### Orçamento
+Sistema de gestão financeira doméstica: despesas fixas, cartões, parcelamentos e receitas, com saldo acumulado e projeção de meses futuros.
+- Simulação de compras sem persistência e relatórios exportáveis (CSV/PDF)
+- Controle de acesso por papéis (administrador, editor, leitor) gerenciado dentro do app e aplicado no banco
+- Cadastro restrito por código de convite, autenticação biométrica e CAPTCHA
+- Integração somente leitura com saldo bancário via Open Finance
+
+`Android` `PWA` `Supabase` `Edge Functions`
+
+#### Revenda Consignada *(privado)*
+Plataforma mobile-first para revenda de roupas em consignação: estoque, ponto de venda, contas a receber e recibos via WhatsApp.
+- Leitura de código de barras e OCR de etiquetas pela câmera
+- Regras de negócio no banco (comissão por trigger, vendas transacionais com trava de estoque)
+- API serverless com validação de esquema, rate limiting e dados sensíveis criptografados
+- Interface com acessibilidade para usuário idoso
+
+`Vercel` `Serverless` `Supabase` `PostgreSQL`
+
+#### Backup Supabase *(privado)*
+Pipeline de backup diário dos bancos de produção para armazenamento em nuvem, com teste mensal de restauração.
+- Execução agendada em GitHub Actions, sem custo de infraestrutura
+- Isolamento de falhas por banco, timeouts e mascaramento de credenciais nos logs
+- Verificação automática de políticas de segurança após restauração
+
+`GitHub Actions` `PostgreSQL` `Shell`
+
+---
+
+<p align="center"><sub>Interesse em automação de processos, infraestrutura de redes e aplicações seguras de baixo custo.</sub></p>
